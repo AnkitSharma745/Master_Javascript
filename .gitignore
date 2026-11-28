@@ -5,4 +5,3 @@ dist/
 coverage/
 !.env.example
 revision/personal/
-config.bat
